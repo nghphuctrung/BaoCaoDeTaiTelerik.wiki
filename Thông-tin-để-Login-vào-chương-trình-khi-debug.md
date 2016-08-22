@@ -1,2 +1,1 @@
-Account Name: admin
-Password: 1234
+Account Name: admin - Password: 1234
