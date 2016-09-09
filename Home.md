@@ -1,1 +1,1 @@
-Welcome to the BaoCaoDeTaiTelerik wiki!
+Xin Chào Thầy và Các Bạn
